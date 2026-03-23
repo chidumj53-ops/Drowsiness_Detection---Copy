@@ -1,0 +1,5 @@
+.vscode/
+__pycache__/
+*.pyc
+.env
+shape_predictor_68_face_landmarks.dat
